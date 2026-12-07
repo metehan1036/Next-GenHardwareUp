@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next-Gen Hardware Up | PC Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Next-Gen Hardware Up</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="components.html">Components</a>
+        <a href="benchmarks.html">Benchmarks</a>
+        <a href="builder.html" class="active">PC Builder</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="tag">INTERACTIVE CONFIGURATOR &amp; CONSULTATION</p>
+        <h1>Custom PC Build Recommender</h1>
+        <p class="hero-desc">
+          Select your primary workload and budget tier to generate a balanced hardware configuration, or send a custom build request below.
+        </p>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="container builder-grid">
+        <div class="card">
+          <h3>1. Instant Build Configurator</h3>
+          <p>Choose your focus area and tier to view recommended parts:</p>
+
+          <div class="form-group">
+            <label for="workload">Primary Workload</label>
+            <select id="workload">
+              <option value="esports">Competitive FPS Gaming (CS2 / Valorant)</option>
+              <option value="ai">Coding, AI &amp; 3D Workloads</option>
+              <option value="allround">2K Ultra Gaming &amp; Streaming</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="tier">Performance Tier</label>
+            <select id="tier">
+              <option value="mid">Balanced Performance</option>
+              <option value="high">Enthusiast Pro</option>
+            </select>
+          </div>
+
+          <button type="button" id="generateBtn" class="btn btn-primary">Generate Build</button>
+
+          <div id="buildResult" class="result-box">
+            <h4>Recommended Configuration</h4>
+            <p>Select your options above and click <strong>Generate Build</strong> to see your tailored hardware list.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>2. Custom Build Request Form</h3>
+          <p>Have specific parts in mind? Submit your preferences for a tailored compatibility check:</p>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="userName">Your Name</label>
+              <input type="text" id="userName" placeholder="e.g., Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="targetGames">Target Games or Software</label>
+              <input type="text" id="targetGames" placeholder="e.g., CS2, Valorant, Local AI Models" required>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Additional Notes / Monitor Preference</label>
+              <textarea id="notes" rows="3" placeholder="e.g., Looking for 2K 360Hz OLED pairing..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-secondary">Submit Request</button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Next-Gen Hardware Up &mdash; Web Design Project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
